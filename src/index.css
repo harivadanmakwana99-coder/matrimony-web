@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Noto Sans Gujarati', 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Noto Serif Gujarati', 'Noto Sans Gujarati', Georgia, serif;
+
+  /* Deep rose / maroon — warm, traditional, trustworthy */
+  --color-brand-50: #fff1f3;
+  --color-brand-100: #ffe0e5;
+  --color-brand-200: #fec6d0;
+  --color-brand-300: #fd9bad;
+  --color-brand-400: #f96283;
+  --color-brand-500: #ef3462;
+  --color-brand-600: #d41a4f;
+  --color-brand-700: #b31042;
+  --color-brand-800: #9f1239;
+  --color-brand-900: #7f1034;
+  --color-brand-950: #47041a;
+
+  /* Marigold accent */
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-300: #fcd34d;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-700: #b45309;
+
+  --color-cream: #fbf7f2;
+  --color-ink: #2b1d1d;
+  --color-muted: #6b5b5b;
+}
+
+@layer base {
+  html {
+    /* Gujarati glyphs have tall matras — give them room. */
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-600;
+  }
+}
