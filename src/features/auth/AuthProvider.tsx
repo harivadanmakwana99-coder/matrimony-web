@@ -80,4 +80,5 @@ export function useAuth(): AuthContextValue {
   return ctx;
 }
 
-export const isFullyVerified = (u: CurrentUserDto | null) => !!u && u.emailVerified && u.mobileVerified;
+/** Mobile OTP verification is currently disabled, so a verified email is enough. */
+export const isFullyVerified = (u: CurrentUserDto | null) => !!u && u.emailVerified;

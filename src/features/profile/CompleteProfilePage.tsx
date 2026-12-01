@@ -1,12 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import { isFullyVerified, useAuth } from '@/features/auth/AuthProvider';
 import { EmailVerificationCard } from '@/features/verification/EmailVerificationCard';
-import { PhoneVerificationCard } from '@/features/verification/PhoneVerificationCard';
 import { PROFILE_STEPS } from '@/shared';
 import { ProfileWizard } from './wizard/ProfileWizard';
 
 /**
- * Landing page after registration: account verification first (email + mobile),
+ * Landing page after registration: email verification first,
  * then the 5-step profile wizard (`?step=basic|career|personal|preferences|media`).
  */
 export function CompleteProfilePage() {
@@ -29,7 +28,6 @@ export function CompleteProfilePage() {
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_320px]">
           <div className="space-y-6">
             <EmailVerificationCard />
-            <PhoneVerificationCard />
           </div>
           <aside className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-brand-100" aria-label={t('profile.completeTitle')}>
             <h2 className="mb-4 font-bold">{t('profile.completeTitle')}</h2>

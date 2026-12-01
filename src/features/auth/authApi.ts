@@ -19,7 +19,5 @@ export const authApi = {
   verifyEmail: (token: string) =>
     api<{ verified: true }>('/auth/verify-email', { method: 'POST', body: { token }, auth: false }),
   resendVerificationEmail: () => api<{ sent: true }>('/auth/resend-verification-email', { method: 'POST' }),
-  verifyMobile: (firebaseIdToken: string) =>
-    api<{ user: CurrentUserDto }>('/auth/verify-mobile', { method: 'POST', body: { firebaseIdToken } }),
   me: () => api<{ user: CurrentUserDto }>('/users/me'),
 };
