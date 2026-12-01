@@ -40,7 +40,13 @@
       "verifiedTitle": "Verified members",
       "verifiedBody": "Every member's email address is verified.",
       "gujaratiTitle": "Made for our samaj",
-      "gujaratiBody": "Built for the 500 Patanwada Rohit Samaj, fully in Gujarati — easy for elders too."
+      "gujaratiBody": "Built for the 500 Patanwada Rohit Samaj, fully in Gujarati — easy for elders too.",
+      "contactTitle": "Your number stays private",
+      "contactBody": "Mobile and email are shared only if you choose, and only with families you approve.",
+      "moderatedTitle": "Verified profiles",
+      "moderatedBody": "Profiles and photos are verified, and any member can report misuse.",
+      "revokeTitle": "Take back access anytime",
+      "revokeBody": "Changed your mind? Withdraw biodata access whenever you want."
     },
     "how": {
       "title": "How it works",
@@ -62,7 +68,46 @@
       "point2": "Parents or siblings can create the profile too",
       "point3": "Respect for tradition and family values"
     },
-    "stickyCta": "Register free"
+    "stickyCta": "Register free",
+    "highlights": {
+      "free": "Free registration",
+      "approval": "Biodata only with your approval",
+      "reviewed": "Verified profiles",
+      "language": "In Gujarati and English"
+    },
+    "privacyDemo": {
+      "eyebrow": "Privacy first",
+      "title": "How your biodata stays safe",
+      "body": "Other families see only a short profile. Your full biodata, extra photos and contact details open only when you say yes.",
+      "sample": "Sample profile",
+      "sampleName": "Bhumi Makwana",
+      "sampleMeta": "24 yrs · B.Com · Ahmedabad",
+      "stage1": "Biodata locked",
+      "stage1Body": "Only the short profile is visible.",
+      "stage2": "Request received",
+      "stage2Body": "A family asks to see the biodata. You decide.",
+      "stage3": "Approved by you",
+      "stage3Body": "Now, and only now, that family can see the biodata.",
+      "approve": "Approve",
+      "decline": "Decline",
+      "locked": "Locked",
+      "open": "Biodata open"
+    },
+    "faq": {
+      "title": "Common questions",
+      "q1": "Is registration free?",
+      "a1": "Yes. Creating a profile and searching for matches are free.",
+      "q2": "Who can join?",
+      "a2": "Families of the 500 Patanwada Rohit Samaj, in Patanwada, across Gujarat or abroad.",
+      "q3": "Can parents create the profile?",
+      "a3": "Yes. A parent, brother, sister or relative can create and manage the profile for a son or daughter.",
+      "q4": "Who can see my photos and biodata?",
+      "a4": "Other members see a short profile and at most your main photo. Your other photos, full biodata and contact details are visible only to families whose request you approve.",
+      "q5": "Can I take back access later?",
+      "a5": "Yes. You can withdraw a family’s access to your biodata at any time.",
+      "q6": "Is the site in Gujarati?",
+      "a6": "Yes. The whole site is in Gujarati, and you can switch to English from the top of the page."
+    }
   },
   "footer": {
     "tagline": "A trusted matrimony platform for the 500 Patanwada Rohit Samaj.",
